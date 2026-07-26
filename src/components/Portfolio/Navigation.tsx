@@ -29,6 +29,7 @@ const Navigation = () => {
     { id: "experience", label: "Experience" },
     { id: "skills", label: "Skills" },
     { id: "portfolio", label: "Portfolio" },
+    { id: "wp-speed", label: "WP-Speed" },
     { id: "contact", label: "Contact" },
   ];
 

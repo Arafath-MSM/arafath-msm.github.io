@@ -3,7 +3,7 @@ import { Github, Linkedin, X, Mail, Heart } from "lucide-react";
 const Footer = () => {
   const socialLinks = [
     { icon: Github, href: "https://github.com/Arafath-MSM", label: "GitHub" },
-    { icon: Linkedin, href: "www.linkedin.com/in/arafath-msm-44420b247", label: "LinkedIn" },
+    { icon: Linkedin, href: "https://www.linkedin.com/in/arafath-msm-44420b247", label: "LinkedIn" },
     { icon: X, href: "https://x.com/MsmArafath", label: "Twitter" },
     { icon: Mail, href: "mailto:msmarafath1@email.com", label: "Email" }
   ];
@@ -54,6 +54,7 @@ const Footer = () => {
                   { label: "About", id: "about" },
                   { label: "Skills", id: "skills" },
                   { label: "Portfolio", id: "portfolio" },
+                  { label: "WP-Speed", id: "wp-speed" },
                   { label: "Contact", id: "contact" }
                 ].map((link, index) => (
                   <button
@@ -88,12 +89,17 @@ const Footer = () => {
 
           {/* Bottom Section */}
           <div className="border-t border-border/50 mt-12 pt-8">
-            <div className="flex flex-col md:flex-row justify-between items-center">
+            <div className="flex flex-col gap-5 md:flex-row justify-between items-center">
               <div className="text-muted-foreground text-sm mb-4 md:mb-0">
                 © 2026 Arafath MSM. All rights reserved.
               </div>
+              <div className="flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm">
+                <a className="text-muted-foreground hover:text-primary transition-colors" href="/terms.html">Terms of Service</a>
+                <a className="text-muted-foreground hover:text-primary transition-colors" href="/privacy.html">Privacy Policy</a>
+                <a className="text-muted-foreground hover:text-primary transition-colors" href="/refund.html">Refund Policy</a>
+              </div>
               <div className="flex items-center text-muted-foreground text-sm">
-                Made with Arafath <Heart className="h-4 w-4 mx-1 text-red-500" />
+                Made by Arafath <Heart className="h-4 w-4 ml-1 text-red-500" />
               </div>
             </div>
           </div>
