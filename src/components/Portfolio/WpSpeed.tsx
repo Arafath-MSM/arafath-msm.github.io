@@ -34,7 +34,7 @@ const WpSpeed = () => {
                 </div>
                 <h3 className="text-2xl font-bold mb-3">5-Site License</h3>
                 <p className="text-muted-foreground mb-8">
-                  One purchase covers use on up to five websites. The plugin is delivered digitally after successful payment.
+                  Each annual license covers use on up to five websites. The plugin is delivered digitally after successful payment.
                 </p>
                 <ul className="space-y-4">
                   {features.map((feature) => (
@@ -47,8 +47,9 @@ const WpSpeed = () => {
               </div>
 
               <div className="p-8 md:p-12 bg-primary/5 border-t lg:border-t-0 lg:border-l border-border/50 flex flex-col justify-center">
-                <p className="text-sm font-medium text-muted-foreground uppercase tracking-wider">One-time purchase</p>
+                <p className="text-sm font-medium text-muted-foreground uppercase tracking-wider">Annual subscription</p>
                 <div className="text-5xl font-bold my-3">$149</div>
+                <p className="text-sm font-medium mb-2">per year</p>
                 <p className="text-sm text-muted-foreground mb-7">
                   Taxes may be calculated at checkout. Payment is processed securely by Paddle.
                 </p>
