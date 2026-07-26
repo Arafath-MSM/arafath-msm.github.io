@@ -55,8 +55,8 @@ const WpSpeed = () => {
                 <Button asChild size="lg" className="w-full shadow-glow">
                   <a href="/pay/"><ShoppingCart className="mr-2 h-5 w-5" />Buy WP-Speed Pro</a>
                 </Button>
-                <a href="mailto:support@zyrace.com" className="mt-5 inline-flex items-center justify-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors">
-                  <Mail className="h-4 w-4" />support@zyrace.com
+                <a href="mailto:info@zyrace.com" className="mt-5 inline-flex items-center justify-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors">
+                  <Mail className="h-4 w-4" />info@zyrace.com
                 </a>
                 <div className="flex items-center justify-center gap-2 mt-5 text-xs text-muted-foreground">
                   <ShieldCheck className="h-4 w-4" />Digital software product
