@@ -6,7 +6,7 @@ import { Briefcase, ChevronRight, MapPin } from "lucide-react";
 const experiences = [
   {
     id: "grand-compass",
-    company: "Grand Compass Holding LLC",
+    company: "Grand Compass Holding LLC OPC",
     role: "Software Engineer",
     period: "Nov 2025 - Present",
     location: "Abu Dhabi, UAE",
