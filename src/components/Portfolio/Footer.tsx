@@ -54,7 +54,6 @@ const Footer = () => {
                   { label: "About", id: "about" },
                   { label: "Skills", id: "skills" },
                   { label: "Portfolio", id: "portfolio" },
-                  { label: "WP-Speed", id: "wp-speed" },
                   { label: "Contact", id: "contact" }
                 ].map((link, index) => (
                   <button
@@ -92,11 +91,6 @@ const Footer = () => {
             <div className="flex flex-col gap-5 md:flex-row justify-between items-center">
               <div className="text-muted-foreground text-sm mb-4 md:mb-0">
                 © 2026 Arafath MSM. All rights reserved.
-              </div>
-              <div className="flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm">
-                <a className="text-muted-foreground hover:text-primary transition-colors" href="/terms.html">Terms of Service</a>
-                <a className="text-muted-foreground hover:text-primary transition-colors" href="/privacy.html">Privacy Policy</a>
-                <a className="text-muted-foreground hover:text-primary transition-colors" href="/refund.html">Refund Policy</a>
               </div>
               <div className="flex items-center text-muted-foreground text-sm">
                 Made by Arafath <Heart className="h-4 w-4 ml-1 text-red-500" />
