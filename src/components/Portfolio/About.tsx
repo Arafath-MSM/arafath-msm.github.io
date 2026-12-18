@@ -1,10 +1,10 @@
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { User, Heart, Coffee, Award } from "lucide-react";
+import { User, Heart, Award } from "lucide-react";
 
 const About = () => {
   const stats = [
-    { icon: User, label: "Years Experience", value: "4+" },
+    { icon: User, label: "Years Experience", value: "5+" },
     { icon: Award, label: "Projects Completed", value: "10+" },
     { icon: Heart, label: "Happy Clients", value: "5+" },
   ];
@@ -38,10 +38,10 @@ const About = () => {
               <div className="space-y-4">
                 <h3 className="text-2xl font-semibold">My Story</h3>
                 <p className="text-muted-foreground leading-relaxed">
-                I’m a detail-oriented software engineer with hands-on experience in full-stack development, Web development, and DevOps practices. I’ve built scalable applications using React.js, Laravel, Django, FastAPI, Spring Boot, Wordpress ,and Shopify with strong foundations in databases like MySQL, PostgreSQL, and SQL Server.
+                I’m a full stack developer and software engineer with 5+ years of industry experience building scalable web applications, enterprise software, ERP systems, and e-commerce platforms. My toolkit includes React.js, Next.js, Node.js, TypeScript, Python, Laravel, Java/Spring Boot, and .NET, backed by PostgreSQL, MySQL, and MongoDB.
                 </p>
                 <p className="text-muted-foreground leading-relaxed">
-                My journey includes collaborating with startups and companies to develop real-world solutions—from full-stack service systems and ERP tools to research projects in AI, NLP, and computer vision. I believe in clean code, scalable design, and continuous learning to deliver high-quality solutions.
+                I translate business requirements into secure, reliable software—from multi-company ERP workflows and connected online stores to AI assistants and intelligent automation. I work across REST APIs, microservices, cloud infrastructure, Docker, and CI/CD, with a focus on clean code, performance, and cross-functional collaboration.
                 </p>
               </div>
 
@@ -63,7 +63,7 @@ const About = () => {
                 <div className="space-y-3">
                   <div className="grid grid-cols-1 gap-1 sm:grid-cols-[120px_1fr] sm:gap-4">
                     <span className="text-muted-foreground">Location</span>
-                    <span className="sm:text-right break-words">Colombo, Sri Lanka</span>
+                    <span className="sm:text-right break-words">Abu Dhabi, UAE</span>
                   </div>
                   <div className="grid grid-cols-1 gap-1 sm:grid-cols-[120px_1fr] sm:gap-4">
                     <span className="text-muted-foreground">Education</span>

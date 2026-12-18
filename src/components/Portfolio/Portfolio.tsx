@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import { ExternalLink, Github, Eye } from "lucide-react";
+import { ExternalLink, Github, Eye, Bot } from "lucide-react";
 import karUIImage from "@/assets/kar_ui.png";
 import resturentUIImage from "@/assets/restaurant .png";
 import ecommerUIImage from "@/assets/e-commerce-franco.png";
@@ -30,14 +30,70 @@ const Portfolio = () => {
   const isLinkAvailable = (url: string) => Boolean(url && url.trim() !== "" && url !== "#");
 
   const projects = [
+{
+  "id": 18,
+  "title": "AI Customer Support & Knowledge Base",
+  "description": "Company knowledge assistant built with Python, FastAPI, OpenAI, and RAG. Indexes documents, retrieves relevant information, and answers website inquiries with conversation logging, fallbacks, and prompt controls.",
+  "category": "ai",
+  "technologies": [
+    "Python",
+    "FastAPI",
+    "OpenAI API",
+    "RAG"
+  ],
+  "image": null,
+  "liveUrl": "#",
+  "githubUrl": "#",
+  "featured": true
+},
+{
+  "id": 19,
+  "title": "Crypto Trading & Market Intelligence",
+  "description": "Full-stack platform for market data analysis, automated trading signals, dashboards, and content automation. Integrates market, news, and social APIs with generation, media processing, scheduling, publishing, and a support chatbot.",
+  "category": "ai",
+  "technologies": [
+    "Next.js",
+    "Python",
+    "FastAPI",
+    "PostgreSQL",
+    "Supabase",
+    "Redis",
+    "Docker",
+    "OpenAI API"
+  ],
+  "image": null,
+  "liveUrl": "#",
+  "githubUrl": "#",
+  "featured": true
+},
+{
+  "id": 20,
+  "title": "HireHero — AI Recruitment Platform",
+  "description": "Recruitment platform with a RAG support chatbot, LangChain job-search agents, transformer-based resume parsing and candidate matching, and pose and gesture analysis for AI interviews. Includes model versioning and deployment monitoring.",
+  "category": "ai",
+  "technologies": [
+    "Python",
+    "FastAPI",
+    "LangChain",
+    "SQLAlchemy",
+    "Streamlit",
+    "OpenAI API",
+    "OpenCV",
+    "MediaPipe"
+  ],
+  "image": null,
+  "liveUrl": "#",
+  "githubUrl": "#",
+  "featured": true
+},
     
     {
       id: 1,
       title: "Karstation Web App",
-      description: "Full-stack vehicle service and invoice management system",
+      description: "Enterprise workshop platform with Admin, Vendor, and Technical portals and 10+ service, spare parts, invoicing, and finance modules. React and Spring Boot microservices use Kafka and WebSockets for real-time updates.",
       image: karUIImage,
       category: "web",
-      technologies: ["React.js", "Spring Boot", "MySQL", "AWS"],
+      technologies: ["React.js", "Java", "Spring Boot", "Microservices", "Kafka", "WebSockets", "MySQL", "AWS EC2/S3"],
       liveUrl: "https://qakarvendor.itaffix.com/login",
       githubUrl: "https://github.com/Arafath-MSM/kar_ui",
       featured: false
@@ -45,7 +101,7 @@ const Portfolio = () => {
     {
       id: 2,
       title: "Food Delivery App",
-      description: "Cross-platform fitness tracking app with workout plans, progress tracking, and social features.",
+      description: "Cross-platform food delivery application built with Flutter, Dart, and Firebase.",
       image: foodDUIImage,
       category: "mobile",
       technologies: ["Flutter", "Dart", "Firebase"],
@@ -122,10 +178,10 @@ const Portfolio = () => {
     {
       id: 9,
       title: "Mojo Homes ",
-      description: "Mojo Homes is a real estate company that provides a platform for buying and selling properties.",
+      description: "Real estate platform with property listings, agent management, and lead generation. A custom API bridge synchronizes Laravel and October CMS, while SEO and loading improvements contributed to 35% higher traffic retention.",
       image: mojoHomesUIImage,
       category: "web",
-      technologies: ["PHP", "Octobercms", "MySQL"],
+      technologies: ["Laravel", "October CMS", "MongoDB"],
       liveUrl: "https://dev.mojohomes.com.au/",
       githubUrl: "#",
       featured: false
@@ -133,21 +189,21 @@ const Portfolio = () => {
     {
       id: 10,
       title: "Chenai Holistic Home Care ",
-      description: "Chenai Holistic Home Care is a home care company that provides a platform for hiring home care services.",
+      description: "Home care services website enhanced with responsive layouts, improved form validation, and refactored PHP backend workflows.",
       image: chenaiHolisticHomeCareUIImage,
       category: "web",
-      technologies: ["PHP", "wordpress", "HTML", "CSS", "JavaScript" , "mysql"],
+      technologies: ["Laravel", "PHP", "MySQL", "Bootstrap"],
       liveUrl: "https://www.chhca.co.uk/",
       githubUrl: "#",
       featured: false
     },
     {
       id: 11,
-      title: "E-Commerce Platform",
-      description: "A modern e-commerce platform with advanced filtering, payment integration, and admin dashboard.",
+      title: "Franco Web — E-Commerce Platform",
+      description: "E-commerce platform with responsive storefronts, advanced filtering, payment integration, and admin modules for product, order, and user management. Contributed frontend and Node.js backend features.",
       image: ecommerUIImage,
       category: "web",
-      technologies: ["PHP", "Wordpress", "MySQL", "Stripe"],
+      technologies: ["Laravel", "Node.js", "MySQL"],
       liveUrl: "https://www.franco.lk/",
       githubUrl: "#",
       featured: true
@@ -187,7 +243,7 @@ const Portfolio = () => {
     },
     {
       id: 15,
-      title: "Ilforbid uk ",
+      title: "Ilford BID UK",
       description: "Ilford is a lively, vibrant town centre offering a mix of shopping, dining, entertainment, and unique independent stores",
       image: ilfordUIImage,
       category: "web",
@@ -198,22 +254,22 @@ const Portfolio = () => {
     },
     {
       id: 16,
-      title: "Uniqgold UAE ",
-      description: "Uniqgold is a multi-brand eCommerce platform managing five different websites across categories such as gold & jewelry, bags, and perfumes. The system delivers seamless shopping experiences with centralized management across all brands.",
+      title: "UniqGold — Multi-brand E-Commerce",
+      description: "Centralized ecosystem supporting 10+ brand websites across WordPress, WooCommerce, and Shopify. Custom themes, plugins, payment integrations, and CSV/Matrixify synchronization reduced manual work by 70%; hosting optimizations improved page load speeds by 40–55%.",
       image: uniqgoldUIImage,
       category: "web",
-      technologies: ["PHP", "Wordpress","Shopify", "MySQL", "Custom Themes & Plugins"],
+      technologies: ["PHP", "Laravel", "WordPress", "WooCommerce", "Shopify", "Liquid", "MySQL", "Matrixify"],
       liveUrl: "https://uniqgold.ae/",
       githubUrl: "#",
       featured: false
     },
     {
       id: 17,
-      title: "GCH ERP ",
-      description: "Currently working on an ERP system built using the Frappe Framework, focused on streamlining business operations and improving data management across departments. The system integrates key modules such as sales, inventory, customer management, reporting, and property management to ensure efficient workflow automation.",
+      title: "GCH — Multi-company ERP",
+      description: "Multi-company ERP covering e-commerce, POS, accounting and finance, supply chain, HRMS, property management, and WhatsApp-integrated helpdesk workflows. Includes automated store synchronization, role-based access, approvals, and activity logs.",
       image: gchErpUIImage,
       category: "web",
-      technologies: ["Python", "Django","React", "MySQL", "Akamai Cloud"],
+      technologies: ["Next.js", "Node.js", "TypeScript", "PostgreSQL", "REST APIs", "VPS"],
       liveUrl: "#",
       githubUrl: "#",
       featured: true
@@ -221,11 +277,18 @@ const Portfolio = () => {
 
   ];
 
+  const projectOrder = [17, 16, 18, 19, 1, 20];
+  projects.sort((a, b) => {
+    const rank = (id: number) => { const i = projectOrder.indexOf(id); return i === -1 ? projectOrder.length : i; };
+    return rank(a.id) - rank(b.id);
+  });
+
   const categories = [
     { id: "all", label: "All Projects" },
     { id: "web", label: "Web Development" },
     { id: "mobile", label: "Mobile Apps" },
-    { id: "design", label: "UI/UX Design" }
+    { id: "design", label: "UI/UX Design" },
+    { id: "ai", label: "AI & Automation" }
   ];
 
   const filteredProjects = filter === "all" 
@@ -274,11 +337,13 @@ const Portfolio = () => {
                 className="group overflow-hidden bg-card-gradient backdrop-blur-sm border-border/50 shadow-soft hover:shadow-strong transition-all duration-300 hover:scale-105"
               >
                 <div className="relative overflow-hidden">
-                  <img
-                    src={project.image}
-                    alt={project.title}
-                    className="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-110"
-                  />
+                  {project.image ? (
+                    <img src={project.image} alt={project.title} className="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-110" loading="lazy" />
+                  ) : (
+                    <div className="flex h-48 items-center justify-center bg-hero-gradient" aria-hidden="true">
+                      <Bot className="h-20 w-20 text-primary-foreground/80" />
+                    </div>
+                  )}
                   {project.featured && (
                     <Badge className="absolute top-4 left-4 bg-primary text-primary-foreground">
                       Featured

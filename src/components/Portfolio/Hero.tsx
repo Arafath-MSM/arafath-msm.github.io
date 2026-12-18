@@ -87,7 +87,7 @@ const Hero = () => {
             </h2>
 
             <p className="mb-12 max-w-2xl text-lg leading-relaxed text-muted-foreground md:text-xl lg:mx-0 mx-auto">
-              I build scalable web and mobile applications with clean code and modern design, turning ideas into seamless digital experiences.
+              With 5+ years of experience, I build scalable full-stack applications, enterprise ERP systems, e-commerce platforms, and AI-powered automation.
             </p>
 
             <div className="mb-16 flex flex-col justify-center gap-4 sm:flex-row lg:justify-start">

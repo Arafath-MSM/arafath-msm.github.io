@@ -5,64 +5,81 @@ import { Briefcase, ChevronRight, MapPin } from "lucide-react";
 
 const experiences = [
   {
-    id: "grand-compass",
-    company: "Grand Compass Holding LLC OPC",
-    role: "Software Engineer",
-    period: "Nov 2025 - Present",
-    location: "Abu Dhabi, UAE",
-    stack: ["PHP", "WordPress", "Shopify", "Flutter", "MySQL", "Python", "React.js"],
-    highlights: [
-      "Designed and maintained a centralized e-commerce ecosystem powering 5+ internal brand websites including UniqGold, UniqWatch, UniqBags, WHIFF, and YAZ & Co.",
-      "Built custom themes, plugins, and PHP modules for product catalogs, loyalty features, and gift card workflows across WordPress and Shopify stores.",
-      "Developed the UniqGold mobile app using Flutter and Dart, with WooCommerce powering the backend for product browsing, cart flows, and order management.",
-      "Automated product, order, and customer sync pipelines with MySQL and CSV/Matrixify processes, cutting manual operations by around 70%.",
-      "Improved regional performance by tuning hosting, SSL, CDN, and DNS setups across Hostinger, Bluehost, and UAE-based servers.",
-      "Supported ERP modules in Python and React.js, plus CRM workflow automation in Freshworks and Tidio for lead tracking and customer support.",
+    "id": "grand-compass",
+    "company": "Grand Compass Holding",
+    "role": "Full Stack Engineer",
+    "period": "Nov 2025 - Present",
+    "location": "Abu Dhabi, UAE",
+    "stack": [
+      "Next.js",
+      "Node.js",
+      "TypeScript",
+      "PostgreSQL",
+      "Python",
+      "FastAPI",
+      "WordPress",
+      "Shopify"
     ],
+    "highlights": [
+      "Contributed to a multi-company ERP covering e-commerce, POS, invoicing, inventory, accounting, supply chain, HRMS, helpdesk, and property management using Next.js, Node.js, TypeScript, and PostgreSQL.",
+      "Implemented ERP integrations, automated data synchronization, role-based permissions, approval workflows, activity logs, and WhatsApp-enabled ticketing.",
+      "Designed and maintained an e-commerce ecosystem for 10+ internal brand websites, including UniqGold, UniqWatch, UniqBags, WHIFF, YAZ & Co, and Wadeem.",
+      "Built custom themes, plugins, PHP/Liquid modules, payment integrations, and CSV/Matrixify pipelines, reducing manual operations by 70% and improving page load speeds by 40–55%.",
+      "Built and deployed a Python/FastAPI customer-support chatbot using OpenAI and RAG over company documents, with conversation logging, fallback responses, and website integration.",
+      "Supported VPS deployment, SSL, DNS, CDN configuration, application security, troubleshooting, and production maintenance."
+    ]
   },
   {
-    id: "fydblock",
-    company: "Fydblock",
-    role: "Software Engineer",
-    period: "May 2023 - Nov 2025",
-    location: "Dubai, UAE",
-    stack: ["React.js", "Spring Boot", "Laravel", "October CMS", "WordPress"],
-    highlights: [
-      "Contributed heavily to Karstation, a vehicle service and invoice platform, across frontend modules and API integration using React, Java, and Spring Boot.",
-      "Implemented real-time updates with Kafka and WebSockets, improving system responsiveness and overall day-to-day usability.",
-      "Resolved 50+ frontend and backend issues, strengthening stability and improving the product experience for business users.",
-      "Built and optimized full-stack features for Mojo Homes and Franco Web, including listings, admin workflows, SEO improvements, and responsive UI behavior.",
-      "Worked closely with QA, backend, and UI teams in Agile sprints to deliver production-ready releases on schedule.",
+    "id": "fydblock",
+    "company": "FydBlock",
+    "role": "Full Stack AI Engineer",
+    "period": "Nov 2024 - Nov 2025",
+    "location": "Dubai, UAE",
+    "stack": [
+      "Python",
+      "Next.js",
+      "FastAPI",
+      "PostgreSQL",
+      "Redis",
+      "Docker",
+      "React.js",
+      "Java",
+      "Spring Boot"
     ],
+    "highlights": [
+      "Developed full-stack features for a crypto trading and market intelligence platform, including backend APIs, historical market analysis, trading signals, and responsive dashboards.",
+      "Integrated market data, news, and social media APIs with automated content generation, media processing, scheduling, and publishing workflows.",
+      "Built a customer-facing knowledge-base chatbot and used PostgreSQL, Supabase, Redis, FastAPI, Docker, and OpenAI integrations.",
+      "Contributed to Karstation’s Admin, Vendor, and Technical portals, delivering 10+ modules across vehicle services, spare parts, workshop operations, invoicing, and finance.",
+      "Integrated Spring Boot microservices with React, Apache Kafka, and WebSockets, improving system response speed by 80%.",
+      "Resolved 50+ frontend, backend, and API issues and supported AWS EC2/S3 deployments within Agile teams."
+    ]
   },
   {
-    id: "codelantic",
-    company: "Codelantic (Pvt) Ltd",
-    role: "Associate Software Engineer",
-    period: "Dec 2022 - May 2023",
-    location: "Colombo, Sri Lanka",
-    stack: ["Laravel", "PHP", "WordPress", "Bootstrap", "MySQL"],
-    highlights: [
-      "Contributed to the company's Laravel website with backend logic, API creation, Blade templates, routing, and authentication improvements.",
-      "Optimized queries and fixed session-handling issues, improving backend performance and making content workflows more reliable.",
-      "Delivered frontend and backend enhancements for CHHCA UK and Ezhuna, including responsiveness, validation, and legacy PHP cleanup.",
-      "Reduced crashes and inconsistent page behavior by rewriting unstable PHP scripts and improving form validation logic.",
+    "id": "codelantic",
+    "company": "Codelantic",
+    "role": "Full Stack Developer",
+    "period": "Jun 2023 - Nov 2024",
+    "location": "Colombo, Sri Lanka",
+    "stack": [
+      "Laravel",
+      "Node.js",
+      "October CMS",
+      "MySQL",
+      "MongoDB",
+      "Python",
+      "FastAPI",
+      "OpenAI API"
     ],
-  },
-  {
-    id: "codelantic-intern",
-    company: "Codelantic (Pvt) Ltd",
-    role: "Intern Software Engineer",
-    period: "Jun 2022 - Dec 2022",
-    location: "Colombo, Sri Lanka",
-    stack: ["PHP", "Laravel", "React", "MySQL"],
-    highlights: [
-      "Contributed to the Codelantic official website using Laravel and React, supporting UI integration, reusable components, and backend-driven content updates.",
-      "Worked on Ilford BID with PHP, Laravel, and MySQL, helping deliver business-focused web features and stable data handling.",
-      "Assisted senior engineers with debugging, testing, and feature refinements, improving reliability across internal and client-facing deliverables.",
-      "Strengthened my practical foundation in full-stack development by collaborating on production tasks, database work, and day-to-day issue resolution.",
-    ],
-  },
+    "highlights": [
+      "Built frontend and Node.js backend modules for Franco Web, including responsive storefronts and product, order, and user administration.",
+      "Developed Mojo Homes property listings, agent management, and lead generation with Laravel, October CMS, and MongoDB; introduced an API bridge to resolve data synchronization issues.",
+      "Improved Mojo Homes SEO and loading efficiency, contributing to 35% higher traffic retention.",
+      "Enhanced CHHCA UK and Ezhuna using Laravel, MySQL, and Bootstrap; reduced crashes by 30% and user errors by 40% through PHP refactoring and validation.",
+      "Contributed to HireHero with a RAG support chatbot, LangChain agents, resume parsing, candidate matching, and OpenCV/MediaPipe interview analysis.",
+      "Supported AI deployment pipelines with model versioning, monitoring, and distributed training techniques."
+    ]
+  }
 ];
 
 const Experience = () => {

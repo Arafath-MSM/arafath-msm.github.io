@@ -1,65 +1,18 @@
 import { Card } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
 import { Badge } from "@/components/ui/badge";
-import { Code, Palette, Zap, Globe, Database, Smartphone } from "lucide-react";
+import { Code, Zap, Globe, Database, Cloud, ShieldCheck, Workflow } from "lucide-react";
 
 const Skills = () => {
   const skillCategories = [
-    {
-      icon: Code,
-      title: "Frontend Development",
-      description: "Creating responsive and interactive user interfaces",
-      skills: ["React", "TypeScript","Laravel", "Next.js", "Vue.js", "Tailwind CSS", "SCSS"],
-      color: "text-blue-500"
-    },
-    {
-      icon: Database,
-      title: "Backend Development",
-      description: "Building robust server-side applications and APIs",
-      skills: ["Laravel", "Spring Boot", "PHP", "Node.js", "Python", "MySQL", "REST APIs"],
-      color: "text-green-500"
-    },
-    {
-      icon: Palette,
-      title: "UI/UX Design",
-      description: "Designing beautiful and user-centered experiences",
-      skills: ["Figma", "Adobe XD", "Sketch", "Prototyping", "User Research", "Design Systems"],
-      color: "text-purple-500"
-    },
-    {
-      icon: Zap,
-      title: "Tools & Workflow",
-      description: "Optimizing development process and deployment",
-      skills: ["Git", "Docker", "AWS", "Vercel", "Webpack", "Jest"],
-      color: "text-orange-500"
-    },
-    {
-      icon: Globe,
-      title: "Web Technologies",
-      description: "Leveraging modern web standards and best practices",
-      skills: ["HTML5", "CSS3", "JavaScript", "Wordpress","Shopify", "Progressive Web Apps", "SEO"],
-      color: "text-cyan-500"
-    },
-    {
-      icon: Smartphone,
-      title: "Mobile Development",
-      description: "Building cross-platform mobile applications",
-      skills: ["React Native", "Flutter", "Mobile UI", "App Store", "Play Store"],
-      color: "text-pink-500"
-    }
-  ];
-
-  const proficiencyLevels = [
-    { skill: "JavaScript/TypeScript", level: 95 },
-    { skill: "React/Next.js", level: 90 },
-    { skill: "Java/Spring Boot", level: 80 },
-    { skill: "PHP/Laravel", level: 95 },
-    { skill: "UI/UX Design", level: 85 },
-    { skill: "Node.js", level: 80 },
-    { skill: "Python", level: 80 },
-    { skill: "Flutter /Mobile Development", level: 85 },
-    { skill: "Wordpress", level: 95 },
-    { skill: "Shopify", level: 95 }
+    { icon: Code, title: "Frontend Development", description: "Building responsive applications and reusable interfaces", skills: ["React.js","Next.js","Angular.js","TypeScript","JavaScript","Tailwind CSS","HTML5","CSS3","React Hooks","Redux","Context API","Material UI","Axios"], color: "text-blue-500" },
+    { icon: Database, title: "Backend & APIs", description: "Developing services, integrations, and enterprise workflows", skills: ["Python","Java","PHP","C#","Node.js","Express.js","Laravel","Spring Boot",".NET","FastAPI","REST APIs","Microservices","Hibernate"], color: "text-green-500" },
+    { icon: Database, title: "Databases & ORM", description: "Managing application data, caching, and persistence", skills: ["SQL","PostgreSQL","MySQL","MongoDB","Redis","SQL Server","Prisma","SQLAlchemy","Supabase"], color: "text-purple-500" },
+    { icon: Globe, title: "CMS & E-Commerce", description: "Connecting stores, payments, and business operations", skills: ["WordPress","WooCommerce","Shopify","Liquid","October CMS","Custom Themes","Plugin Development","Shopify Apps","Payment Gateways"], color: "text-cyan-500" },
+    { icon: Zap, title: "AI & Automation", description: "Building knowledge assistants and intelligent workflows", skills: ["OpenAI API","RAG","LangChain","AI Agents","Transformers","OpenCV","MediaPipe","Streamlit","Prompt Design","AI Safety"], color: "text-pink-500" },
+    { icon: Cloud, title: "Cloud & Delivery", description: "Deploying and maintaining reliable applications", skills: ["AWS EC2","AWS S3","AWS Bedrock","AWS SageMaker","GCP","Azure ML","Docker","Kubernetes","MLflow","CI/CD","GitHub Actions","Git","GitHub","VPS"], color: "text-orange-500" },
+    { icon: ShieldCheck, title: "Testing & Security", description: "Validating features and securing application access", skills: ["Jest","JUnit","React Testing Library","Zod","Unit Testing","JWT","OAuth 2.0","RBAC","CORS","API Security","SSL/TLS"], color: "text-blue-500" },
+    { icon: Workflow, title: "Integration & Collaboration", description: "Delivering connected systems with cross-functional teams", skills: ["Apache Kafka","WebSockets","Third-party APIs","Agile","Jira","Problem-solving","Analytical Thinking","Teamwork"], color: "text-green-500" }
   ];
 
   return (
@@ -106,24 +59,7 @@ const Skills = () => {
             ))}
           </div>
 
-          {/* Proficiency Levels */}
-          <Card className="p-8 bg-card-gradient backdrop-blur-sm border-border/50 shadow-medium">
-            <h3 className="text-2xl font-semibold mb-8 text-center">Proficiency Levels</h3>
-            <div className="grid md:grid-cols-2 gap-8">
-              {proficiencyLevels.map((item, index) => (
-                <div key={index} className="space-y-3">
-                  <div className="flex justify-between items-center">
-                    <span className="font-medium">{item.skill}</span>
-                    <span className="text-sm text-muted-foreground">{item.level}%</span>
-                  </div>
-                  <Progress 
-                    value={item.level} 
-                    className="h-2 bg-muted"
-                  />
-                </div>
-              ))}
-            </div>
-          </Card>
+
         </div>
       </div>
     </section>
