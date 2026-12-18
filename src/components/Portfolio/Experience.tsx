@@ -18,15 +18,21 @@ const experiences = [
       "Python",
       "FastAPI",
       "WordPress",
-      "Shopify"
+      "Shopify",
+      "REST APIs",
+      "VPS",
+      "Hostinger",
+      "Bluehost",
+      "Tasjeel"
     ],
     "highlights": [
       "Contributed to a multi-company ERP covering e-commerce, POS, invoicing, inventory, accounting, supply chain, HRMS, helpdesk, and property management using Next.js, Node.js, TypeScript, and PostgreSQL.",
       "Implemented ERP integrations, automated data synchronization, role-based permissions, approval workflows, activity logs, and WhatsApp-enabled ticketing.",
       "Designed and maintained an e-commerce ecosystem for 10+ internal brand websites, including UniqGold, UniqWatch, UniqBags, WHIFF, YAZ & Co, and Wadeem.",
-      "Built custom themes, plugins, PHP/Liquid modules, payment integrations, and CSV/Matrixify pipelines, reducing manual operations by 70% and improving page load speeds by 40–55%.",
+      "Built custom themes, plugins, and PHP/Liquid modules with Tabby, Tamara, and MyFatoorah payment integrations, plus delivery partner API integrations including Al Baraka.",
       "Built and deployed a Python/FastAPI customer-support chatbot using OpenAI and RAG over company documents, with conversation logging, fallback responses, and website integration.",
-      "Supported VPS deployment, SSL, DNS, CDN configuration, application security, troubleshooting, and production maintenance."
+      "Managed hosting environments across Hostinger, Bluehost, and Tasjeel, including VPS deployment, server maintenance, domain and DNS management, SSL certificates, and CDN configuration.",
+      "Managed website and database backups, hosting administration, application updates, production troubleshooting, and performance tuning to support reliable daily operations."
     ]
   },
   {
@@ -78,6 +84,20 @@ const experiences = [
       "Enhanced CHHCA UK and Ezhuna using Laravel, MySQL, and Bootstrap; reduced crashes by 30% and user errors by 40% through PHP refactoring and validation.",
       "Contributed to HireHero with a RAG support chatbot, LangChain agents, resume parsing, candidate matching, and OpenCV/MediaPipe interview analysis.",
       "Supported AI deployment pipelines with model versioning, monitoring, and distributed training techniques."
+    ]
+  },
+  {
+    id: "codelantic-intern",
+    company: "Codelantic (Pvt) Ltd",
+    role: "Intern Software Engineer",
+    period: "Jun 2022 - Dec 2022",
+    location: "Colombo, Sri Lanka",
+    stack: ["PHP", "Laravel", "React", "MySQL"],
+    highlights: [
+      "Contributed to the Codelantic official website using Laravel and React, supporting UI integration, reusable components, and backend-driven content updates.",
+      "Worked on Ilford BID with PHP, Laravel, and MySQL, helping deliver business-focused web features and stable data handling.",
+      "Assisted senior engineers with debugging, testing, and feature refinements, improving reliability across internal and client-facing deliverables.",
+      "Strengthened my practical foundation in full-stack development by collaborating on production tasks, database work, and day-to-day issue resolution."
     ]
   }
 ];

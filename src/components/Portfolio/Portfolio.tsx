@@ -20,6 +20,9 @@ import NemraUIImage from "@/assets/Nemra.png";
 import ilfordUIImage from "@/assets/ilford.png";
 import uniqgoldUIImage from "@/assets/uniqgold.png";
 import gchErpUIImage from "@/assets/gch-erp.png";
+import customerSupportImage from "@/assets/customer-support.jpg";
+import marketIntelligenceImage from "@/assets/market-intelligence.jpg";
+import recruitmentImage from "@/assets/recruitment-interview.jpg";
 
 const Portfolio = () => {
   const [filter, setFilter] = useState("all");
@@ -41,7 +44,8 @@ const Portfolio = () => {
     "OpenAI API",
     "RAG"
   ],
-  "image": null,
+  "image": customerSupportImage,
+  "imageAlt": "Customer support professional working with a headset and laptop",
   "liveUrl": "#",
   "githubUrl": "#",
   "featured": true
@@ -61,7 +65,8 @@ const Portfolio = () => {
     "Docker",
     "OpenAI API"
   ],
-  "image": null,
+  "image": marketIntelligenceImage,
+  "imageAlt": "Financial market charts displayed on a trading screen",
   "liveUrl": "#",
   "githubUrl": "#",
   "featured": true
@@ -81,7 +86,8 @@ const Portfolio = () => {
     "OpenCV",
     "MediaPipe"
   ],
-  "image": null,
+  "image": recruitmentImage,
+  "imageAlt": "Recruiters conducting an online interview with laptops",
   "liveUrl": "#",
   "githubUrl": "#",
   "featured": true
@@ -255,10 +261,10 @@ const Portfolio = () => {
     {
       id: 16,
       title: "UniqGold — Multi-brand E-Commerce",
-      description: "Centralized ecosystem supporting 10+ brand websites across WordPress, WooCommerce, and Shopify. Custom themes, plugins, payment integrations, and CSV/Matrixify synchronization reduced manual work by 70%; hosting optimizations improved page load speeds by 40–55%.",
+      description: "Multi-brand e-commerce ecosystem supporting 10+ WordPress, WooCommerce, and Shopify stores. Integrated third-party payment APIs including Tabby, Tamara, and MyFatoorah, alongside delivery partner APIs such as Al Baraka. Built custom PHP/Liquid modules, themes, and plugins for product filtering, SKU-based discounts, multi-currency pricing, loyalty rewards, and connected checkout and delivery workflows.",
       image: uniqgoldUIImage,
       category: "web",
-      technologies: ["PHP", "Laravel", "WordPress", "WooCommerce", "Shopify", "Liquid", "MySQL", "Matrixify"],
+      technologies: ["PHP", "Laravel", "WordPress", "WooCommerce", "Shopify", "Liquid", "MySQL", "REST APIs", "Tabby", "Tamara", "MyFatoorah", "Delivery APIs"],
       liveUrl: "https://uniqgold.ae/",
       githubUrl: "#",
       featured: false
@@ -268,7 +274,7 @@ const Portfolio = () => {
       title: "GCH — Multi-company ERP",
       description: "Multi-company ERP covering e-commerce, POS, accounting and finance, supply chain, HRMS, property management, and WhatsApp-integrated helpdesk workflows. Includes automated store synchronization, role-based access, approvals, and activity logs.",
       image: gchErpUIImage,
-      category: "web",
+      category: "erp-crm",
       technologies: ["Next.js", "Node.js", "TypeScript", "PostgreSQL", "REST APIs", "VPS"],
       liveUrl: "#",
       githubUrl: "#",
@@ -286,6 +292,7 @@ const Portfolio = () => {
   const categories = [
     { id: "all", label: "All Projects" },
     { id: "web", label: "Web Development" },
+    { id: "erp-crm", label: "ERP & CRM" },
     { id: "mobile", label: "Mobile Apps" },
     { id: "design", label: "UI/UX Design" },
     { id: "ai", label: "AI & Automation" }
@@ -338,7 +345,7 @@ const Portfolio = () => {
               >
                 <div className="relative overflow-hidden">
                   {project.image ? (
-                    <img src={project.image} alt={project.title} className="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-110" loading="lazy" />
+                    <img src={project.image} alt={project.imageAlt ?? project.title} className="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-110" loading="lazy" />
                   ) : (
                     <div className="flex h-48 items-center justify-center bg-hero-gradient" aria-hidden="true">
                       <Bot className="h-20 w-20 text-primary-foreground/80" />
